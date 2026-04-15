@@ -1,7 +1,45 @@
-    <div class="grid-container">
-      <div class="grid-x grid-padding-x">
-        <div class="large-12 cell">
-          <h1>Hansablock</h1>
-        </div>
-      </div>
+    <div class="word-container">
+      <span class="letter-cell">h</span>
+      <span class="letter-cell">a</span>
+      <span class="letter-cell">n</span>
+      <span class="letter-cell">s</span>
+      <span class="letter-cell">a</span>
+      <span class="letter-cell">b</span>
+      <span class="letter-cell">l</span>
+      <span class="letter-cell">o</span>
+      <span class="letter-cell">c</span>
+      <span class="letter-cell">k</span>
     </div>
+    <style>
+      .word-container {
+        width: 80%;
+        min-height: 80%;
+        max-width: 80vw;
+        min-height: 80vh;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        border: 1px solid #000;
+        border-radius: 12px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        padding: 16px;
+        gap: 8px;
+      }
+      @media (min-width: 768px) {
+        .word-container {
+          grid-template-columns: repeat(5, 1fr);
+          grid-template-rows: repeat(2, 1fr);
+        }
+      }
+      .letter-cell {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: clamp(3rem, 18vw, 12rem);
+        font-family: Arial, sans-serif;
+        text-transform: lowercase;
+      }
+    </style>

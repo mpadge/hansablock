@@ -39,7 +39,7 @@ console.log(UNCSS_OPTIONS);
 // Build the "dist" folder by running all of the below tasks
 // Sass must be run later so UnCSS can search for used classes in the others assets.
 gulp.task('build',
-  gulp.series(clean, gulp.parallel(pages, () => blogPosts(PATHS), javascript, images, copy, copyRoot), sassBuild,)
+  gulp.series(clean, gulp.parallel(pages, javascript, images, copy, copyRoot), sassBuild,)
 );
 
 // Build the site, run the server, and watch for file changes

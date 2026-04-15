@@ -39,7 +39,7 @@ console.log(UNCSS_OPTIONS);
 // Build the "dist" folder by running all of the below tasks
 // Sass must be run later so UnCSS can search for used classes in the others assets.
 gulp.task('build',
-  gulp.series(clean, gulp.parallel(pages, javascript, images, copy, copyRoot), sassBuild,)
+  gulp.series(clean, gulp.parallel(pages, javascript, images, copy), sassBuild,)
 );
 
 // Build the site, run the server, and watch for file changes
@@ -60,12 +60,6 @@ function copy() {
     .pipe(gulp.dest(PATHS.dist + '/assets'));
 }
 
-// Copy root-level files (e.g. _headers) directly to dist
-function copyRoot() {
-  return gulp.src('src/_headers')
-    .pipe(gulp.dest(PATHS.dist));
-}
-
 // Copy page templates into finished HTML files
 function pages() {
   return gulp.src('src/pages/**/*.{html,hbs,handlebars}')
@@ -78,8 +72,6 @@ function pages() {
     }))
     .pipe(gulp.dest(PATHS.dist));
 }
-
-import { blogPosts } from './.gulp/tasks/blogPosts';
 
 // Load updated HTML templates and partials into Panini
 function resetPages(done) {

@@ -33,6 +33,16 @@ body {
   }
 }
 
+.wandering-dot {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #555;
+  pointer-events: none;
+  transition: left 3s ease-in-out, top 3s ease-in-out;
+}
+
 .letter-cell {
   display: flex;
   align-items: center;

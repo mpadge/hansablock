@@ -22,15 +22,17 @@ if (wrapper) {
   dot.className = 'wandering-dot';
   wrapper.appendChild(dot);
 
+  dot.style.left = Math.random() * (window.innerWidth  - 8) + 'px';
+  dot.style.top  = Math.random() * (window.innerHeight - 8) + 'px';
+
   function moveDot() {
     if (Math.random() < 0.5) {
-      dot.style.left = Math.random() * (window.innerWidth - 8) + 'px';
+      dot.style.left = Math.random() * (window.innerWidth  - 8) + 'px';
     } else {
-      dot.style.top = Math.random() * (window.innerHeight - 8) + 'px';
+      dot.style.top  = Math.random() * (window.innerHeight - 8) + 'px';
     }
   }
 
-  moveDot();
   setInterval(moveDot, 3000);
 }
 

@@ -16,26 +16,6 @@ require('foundation-sites');
 
 $(document).foundation();
 
-const wrapper = document.querySelector('.center-wrapper');
-if (wrapper) {
-  const dot = document.createElement('div');
-  dot.className = 'wandering-dot';
-  wrapper.appendChild(dot);
-
-  dot.style.left = Math.random() * (window.innerWidth  - 8) + 'px';
-  dot.style.top  = Math.random() * (window.innerHeight - 8) + 'px';
-
-  function moveDot() {
-    if (Math.random() < 0.5) {
-      dot.style.left = Math.random() * (window.innerWidth  - 8) + 'px';
-    } else {
-      dot.style.top  = Math.random() * (window.innerHeight - 8) + 'px';
-    }
-  }
-
-  setInterval(moveDot, 3000);
-}
-
 document.querySelectorAll('.mobile-sidebar-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     const panel = document.querySelector(btn.dataset.panel);

@@ -11,6 +11,33 @@ body {
   background-repeat: no-repeat;
   opacity: 0.1;
   pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.show-image-btn {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  border: 1px solid #000;
+  border-radius: var(--border-radius);
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.page-content {
+  transition: opacity 0.4s ease;
+}
+
+body.photo-mode .page-content {
+  opacity: 0;
+  pointer-events: none;
+}
+
+body.photo-mode .bg-photo {
+  opacity: 1;
 }
 
 .center-wrapper {

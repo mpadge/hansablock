@@ -28,6 +28,14 @@ if (bgPhoto) {
   bgPhoto.style.backgroundPosition = corner;
 }
 
+const showImageBtn = document.getElementById('show-image-btn');
+if (showImageBtn) {
+  showImageBtn.addEventListener('click', () => {
+    const photoMode = document.body.classList.toggle('photo-mode');
+    showImageBtn.textContent = photoMode ? 'Text anzeigen' : 'Bild anzeigen';
+  });
+}
+
 document.querySelectorAll('.mobile-sidebar-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     const panel = document.querySelector(btn.dataset.panel);

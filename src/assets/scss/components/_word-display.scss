@@ -3,6 +3,16 @@ body {
   background: linear-gradient(to bottom, #f8f8f8, #e8e8e8);
 }
 
+.bg-photo {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
 .center-wrapper {
   width: 100vw;
   display: flex;

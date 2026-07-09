@@ -14,14 +14,30 @@ body {
 
 .site-title {
   width: 80vw;
+  max-width: 100%;
+  box-sizing: border-box;
   border: 1px solid #000;
   border-radius: 12px;
   padding: 16px;
   margin: 0;
   text-align: center;
-  font-size: clamp(3rem, 18vw, 8rem);
+  font-size: clamp(2rem, 10vw, 8rem);
   font-family: Arial, sans-serif;
   text-transform: lowercase;
+}
+
+.site-title-line {
+  display: inline;
+}
+
+@media (max-width: 767px) {
+  .site-title {
+    font-size: clamp(2.5rem, 18vw, 6rem);
+  }
+
+  .site-title-line {
+    display: block;
+  }
 }
 
 .nav-cards-container {

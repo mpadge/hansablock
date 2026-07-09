@@ -127,3 +127,23 @@ body.photo-mode .page-content {
 .nav-cards-container .cell {
   margin-bottom: 1.5rem;
 }
+
+.vision-list {
+  font-size: 125%;
+}
+
+.impressum {
+  padding: 2rem 1.5rem 3rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #555;
+
+  a {
+    color: #555;
+    text-decoration: underline;
+
+    &:hover {
+      color: #0a0a0a;
+    }
+  }
+}

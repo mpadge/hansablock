@@ -16,17 +16,14 @@ require('foundation-sites');
 
 $(document).foundation();
 
-const bgPhoto = document.querySelector('.bg-photo');
-if (bgPhoto) {
-  const images = ['Dortmunder-Str.png', 'Emdener-Str.png', 'Leerer-Str.png'];
-  const corners = ['top left', 'top right', 'bottom left', 'bottom right'];
+const images = ['Dortmunder-Str.png', 'Emdener-Str.png', 'Leerer-Str.png'];
+const corners = ['top left', 'top right', 'bottom left', 'bottom right'];
 
-  const image = images[Math.floor(Math.random() * images.length)];
-  const corner = corners[Math.floor(Math.random() * corners.length)];
+const image = images[Math.floor(Math.random() * images.length)];
+const corner = corners[Math.floor(Math.random() * corners.length)];
 
-  bgPhoto.style.backgroundImage = `url(/assets/img/${image})`;
-  bgPhoto.style.backgroundPosition = corner;
-}
+document.body.style.setProperty('--bg-photo-url', `url(/assets/img/${image})`);
+document.body.style.setProperty('--bg-photo-position', corner);
 
 const showImageBtn = document.getElementById('show-image-btn');
 if (showImageBtn) {

@@ -3,7 +3,6 @@
 @import 'settings';
 @import 'foundation';
 @import 'motion-ui';
-@import 'components/word-display';
 
 // Global styles
 @include foundation-global-styles;
@@ -160,3 +159,5 @@
   color: #0a0a0a;
   margin-bottom: 0.5rem;
 }
+
+@import 'components/word-display';

@@ -1,17 +1,26 @@
-body {
-  margin: 0;
-  background: linear-gradient(to bottom, #f8f8f8, #e8e8e8);
+html {
+  height: 100%;
 }
 
-.bg-photo {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  background-size: cover;
+body {
+  margin: 0;
+  min-height: 100%;
+  background-color: #f0f0f0;
   background-repeat: no-repeat;
-  opacity: 0.1;
-  pointer-events: none;
-  transition: opacity 0.4s ease;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: var(--bg-photo-position, center);
+  background-image: linear-gradient(
+      to bottom,
+      rgba(248, 248, 248, var(--bg-overlay-alpha, 0.9)),
+      rgba(232, 232, 232, var(--bg-overlay-alpha, 0.9))
+    ),
+    var(--bg-photo-url, none);
+  transition: background-image 0.4s ease;
+}
+
+body.photo-mode {
+  --bg-overlay-alpha: 0;
 }
 
 .show-image-btn {
@@ -34,10 +43,6 @@ body {
 body.photo-mode .page-content {
   opacity: 0;
   pointer-events: none;
-}
-
-body.photo-mode .bg-photo {
-  opacity: 1;
 }
 
 .center-wrapper {
